@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# RAG project artifacts
+vector_store/
+chroma_db/
+.chroma/
+index/
+embeddings_cache/
+
+# Corpus: keep only the 5 tracked docs; everything else in documents/ stays local
+documents/*
+!documents/what-is-a-container.md
+!documents/what-is-an-image.md
+!documents/what-is-a-registry.md
+!documents/what-is-docker-compose.md
+!documents/writing-a-dockerfile.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/

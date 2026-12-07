@@ -1,0 +1,7 @@
+beautifulsoup4
+chromadb
+markdownify
+python-dotenv
+requests
+rich
+sentence-transformers
